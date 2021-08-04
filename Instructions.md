@@ -12,4 +12,6 @@
            OR Tap Battery and then Battery optimization.
         3. Find Raksha app in the list and change Battery optimization to Don't optimise.
 
+PS: Onboarding Music Credits-https://www.bensound.com
+
 
