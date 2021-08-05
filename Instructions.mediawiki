@@ -18,6 +18,7 @@
   Check that Raksha is under Not allowed
 
 * OnePlus
+  
   Battery Optimization settings
   Go to Settings on your phone
   Tap Battery, then tap on Battery Optimization
