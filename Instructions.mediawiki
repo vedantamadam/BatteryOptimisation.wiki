@@ -5,27 +5,31 @@
   From the list of apps, search for Raksha
   Select Don't Optimize
   Tap Done
+
 * Samsung: 
   Go to Settings on your phone
   Tap Apps
   Search for and select Raksha, then tap Battery
   Disable Optimize battery usage for the Raksha app  
+
 * Huawei:
   Go to Settings on your phone
   Search for Battery Optimization
   Check that Raksha is under Not allowed
 
 * OnePlus
-  *Battery Optimization settings*
-   Go to Settings on your phone
-   Tap Battery, then tap on Battery Optimization
-   Switch to All Apps list, then select Raksha
-   Choose Don’t optimize
-   *Apps & Notification settings*
-    Go to Settings on your phone
-    Tap Apps & notifications
-    Tap Special app access, then select Raksha
-    Turn off Battery optimization
+  Battery Optimization settings
+  Go to Settings on your phone
+  Tap Battery, then tap on Battery Optimization
+  Switch to All Apps list, then select Raksha
+  Choose Don’t optimize
+   
+  Apps & Notification settings
+  Go to Settings on your phone
+  Tap Apps & notifications
+  Tap Special app access, then select Raksha
+  Turn off Battery optimization
+
 * Google Pixel
   Go to Settings on your phone, then tap on Battery
   Tap the three dots menu, then tap on Battery Optimization
