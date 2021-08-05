@@ -20,12 +20,14 @@
 * OnePlus
   
   Battery Optimization settings
+  
   Go to Settings on your phone
   Tap Battery, then tap on Battery Optimization
   Switch to All Apps list, then select Raksha
   Choose Don’t optimize
    
   Apps & Notification settings
+  
   Go to Settings on your phone
   Tap Apps & notifications
   Tap Special app access, then select Raksha
