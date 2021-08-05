@@ -41,6 +41,13 @@
   Tap Advanced, then Special app access
   Tap Battery optimization and make sure Raksha is on the Not optimized list
 
+* Realme
+  Settings
+  Battery
+  More Battery Settings
+  Optimize Battery Use
+  Select Raksha & make sure it's set to 'Don't Optimize'
+
 
 PS: Onboarding Music Credits-https://www.bensound.com
 
