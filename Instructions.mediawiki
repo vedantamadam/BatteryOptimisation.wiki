@@ -37,6 +37,7 @@
   Go to Settings on your phone, then tap on Battery
   Tap the three dots menu, then tap on Battery Optimization
   Select Raksha and make sure it’s set to Not optimized
+  or
   Go back to Settings, then tap on Apps & Notifications
   Tap Advanced, then Special app access
   Tap Battery optimization and make sure Raksha is on the Not optimized list
@@ -47,6 +48,12 @@
   More Battery Settings
   Optimize Battery Use
   Select Raksha & make sure it's set to 'Don't Optimize'
+  &
+  Please long press on the app icon.
+  Select App Info
+  Battery Usage
+  Allow background acitivity.
+
 
 
 PS: Onboarding Music Credits-https://www.bensound.com
